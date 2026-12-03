@@ -3,7 +3,7 @@
     "id": "anna",
     "platform": "android",
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
-    "goal": "Create an account and set up her first item without help.",
+    "goal": "Browse deals on Home, find a kitchen or home product, and save it to her wishlist without help.",
     "locale": "en-GB",
     "geo": [51.5072, -0.1276],
     "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
@@ -12,7 +12,7 @@
     "id": "malik",
     "platform": "android",
     "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
-    "goal": "Reach the main feature as fast as possible, skipping optional steps.",
+    "goal": "Search for headphones as fast as possible, compare prices, and add the best deal to Cart.",
     "locale": "en-US",
     "geo": [40.7128, -74.006],
     "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
@@ -92,8 +92,8 @@
   {
     "id": "clara",
     "platform": "ios",
-    "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
-    "goal": "Explore the app and judge whether it is worth paying for.",
+    "profile": "Designer, 34, notices every misaligned pixel, refuses location and camera access.",
+    "goal": "Explore Home, Search, Scan (denying camera access), and AI Copilots to judge visual polish and whether the app is worth keeping.",
     "locale": "fr-FR",
     "geo": [48.8566, 2.3522],
     "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "light"}
@@ -102,7 +102,7 @@
     "id": "jonas",
     "platform": "ios",
     "profile": "Engineer, 45, uses an iPad with a large accessibility text size.",
-    "goal": "Complete the main task, then try to break it with odd inputs.",
+    "goal": "Search for a product, test the AI Copilots and Receipt Watchdog on iPad, and try odd or empty inputs to break forms.",
     "locale": "de-DE",
     "geo": [52.52, 13.405],
     "device": {"simulator": "iPad Air 11-inch (M2)", "ios": 18, "text_size": "accessibility-extra-large", "theme": "dark"}
